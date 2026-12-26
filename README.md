@@ -10,7 +10,7 @@ odak seansları**.
 
 ## İndir
 
-**[En son sürümü indir →](https://github.com/tungarix/habit-tracker/releases/latest)**
+**[En son sürümü indir →](https://github.com/Aktenak/habit-tracker/releases/latest)**
 (Windows, portable — kurulum gerektirmez, zip'i açıp `aktenak_habit_tracker.exe`'yi
 çalıştırman yeterli.)
 
@@ -19,7 +19,7 @@ yayımcı"). Bu bilinen bir sınır — kod imzalama sertifikası şu an kapsam 
 için: **Ek bilgi → Yine de çalıştır**. Kaynağa güvenmek istemiyorsan kodun tamamı bu
 repoda, MIT lisanslı — inceleyip kendin derleyebilirsin.
 
-Sorun/öneri için [Issues](https://github.com/tungarix/habit-tracker/issues)
+Sorun/öneri için [Issues](https://github.com/Aktenak/habit-tracker/issues)
 sekmesini kullanabilirsin.
 
 ## Code signing policy

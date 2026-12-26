@@ -14,7 +14,7 @@ register itself to start with Windows.
 
 ### Supported versions
 
-Only the [latest release](https://github.com/tungarix/habit-tracker/releases/latest)
+Only the [latest release](https://github.com/Aktenak/habit-tracker/releases/latest)
 gets security fixes. If you are on an older version, update first and check
 whether the problem is still there.
 
@@ -23,7 +23,7 @@ whether the problem is still there.
 **Please do not open a public issue for a security problem.**
 
 Use GitHub's private reporting instead:
-**[Report a vulnerability](https://github.com/tungarix/habit-tracker/security/advisories/new)**
+**[Report a vulnerability](https://github.com/Aktenak/habit-tracker/security/advisories/new)**
 (repository → *Security* tab → *Report a vulnerability*). Only the maintainer
 sees the report.
 
@@ -64,7 +64,7 @@ attestation. With the [GitHub CLI](https://cli.github.com/) installed:
 
 ```powershell
 Get-FileHash .\aktenak-habit-tracker-v1.2.1-windows.zip -Algorithm SHA256
-gh attestation verify .\aktenak-habit-tracker-v1.2.1-windows.zip -R tungarix/habit-tracker
+gh attestation verify .\aktenak-habit-tracker-v1.2.1-windows.zip --owner tungarix
 ```
 
 Compare the hash with `SHA256SUMS.txt`. Use the file name of the release you
@@ -84,7 +84,7 @@ kaydedebilir.
 ### Desteklenen sürümler
 
 Güvenlik düzeltmeleri yalnızca
-[son sürüme](https://github.com/tungarix/habit-tracker/releases/latest) gelir.
+[son sürüme](https://github.com/Aktenak/habit-tracker/releases/latest) gelir.
 Eski bir sürümdeysen önce güncelle, sorun hâlâ varsa bildir.
 
 ### Açık bildirme
@@ -92,7 +92,7 @@ Eski bir sürümdeysen önce güncelle, sorun hâlâ varsa bildir.
 **Güvenlik sorunu için lütfen herkese açık issue açma.**
 
 Bunun yerine GitHub'ın özel bildirimini kullan:
-**[Güvenlik açığı bildir](https://github.com/tungarix/habit-tracker/security/advisories/new)**
+**[Güvenlik açığı bildir](https://github.com/Aktenak/habit-tracker/security/advisories/new)**
 (depo → *Security* sekmesi → *Report a vulnerability*). Bildirimi yalnızca
 bakımcı görür.
 
@@ -133,7 +133,7 @@ Her sürümde `SHA256SUMS.txt` ve GitHub build provenance attestation'ı var.
 
 ```powershell
 Get-FileHash .\aktenak-habit-tracker-v1.2.1-windows.zip -Algorithm SHA256
-gh attestation verify .\aktenak-habit-tracker-v1.2.1-windows.zip -R tungarix/habit-tracker
+gh attestation verify .\aktenak-habit-tracker-v1.2.1-windows.zip --owner tungarix
 ```
 
 Çıkan özeti `SHA256SUMS.txt` ile karşılaştır. Dosya adı olarak indirdiğin

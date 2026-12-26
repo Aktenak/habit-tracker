@@ -58,7 +58,7 @@ class _GuncellemeAcilisState extends ConsumerState<GuncellemeAcilis> {
           builder: (c) => AlertDialog(
             title: const Text('Yeni sürümleri denetleyeyim mi?'),
             content: const Text(
-              'Uygulama yalnızca github.com/tungarix/habit-tracker adresine '
+              'Uygulama yalnızca github.com/Aktenak/habit-tracker adresine '
               'yeni sürüm var mı diye sorar; kişisel veri göndermez. '
               'Bunu sonra Yedek & Ayarlar bölümünden değiştirebilirsin.',
             ),

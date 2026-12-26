@@ -18,10 +18,10 @@ body:
       label: Uygulama sürümü / Version
       description: >-
         İndirdiğin sürüm; zip dosyasının adında yazar (ör. `v1.2.1`). Emin
-        değilsen [Releases](https://github.com/tungarix/habit-tracker/releases)
+        değilsen [Releases](https://github.com/Aktenak/habit-tracker/releases)
         sayfasından kontrol et. / The release you downloaded; it is in the zip
         file name (e.g. `v1.2.1`). If unsure, check the
-        [Releases](https://github.com/tungarix/habit-tracker/releases) page.
+        [Releases](https://github.com/Aktenak/habit-tracker/releases) page.
       options:
         - v1.2.1
         - v1.2.0

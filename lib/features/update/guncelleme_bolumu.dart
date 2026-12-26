@@ -153,7 +153,7 @@ class _GuncellemeBolumuState extends ConsumerState<GuncellemeBolumu> {
               contentPadding: EdgeInsets.zero,
               title: const Text('Yeni sürümleri denetle'),
               subtitle: const Text(
-                'Günde en çok bir kez yalnız github.com/tungarix/habit-tracker '
+                'Günde en çok bir kez yalnız github.com/Aktenak/habit-tracker '
                 'adresine sürüm sorar; kişisel veri göndermez.',
               ),
               value: g.denetim ?? false,
